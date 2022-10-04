@@ -9,3 +9,7 @@ Welcome to the CMPUT404-GroupProject wiki!
 | mengju Liao | mengju |
 | Mia         | Mia    |
 
+## Meeting Record
+
+## Capstone part 0
+
